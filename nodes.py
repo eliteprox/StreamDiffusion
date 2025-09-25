@@ -1,6 +1,6 @@
 import torch
 # --- Modular ControlNet+TRT nodes ---
-from streamdiffusion import create_wrapper_from_config
+from .controlnet_pipeline import create_wrapper_from_config
 from PIL import Image
 import numpy as np
 import torch
